@@ -54,6 +54,10 @@ See: `docs/ARTIFACTS.md`
 
 Additional instrument families may exist in non-public lanes; not shipped in this public Phase-1.
 
+## Contracts
+
+Receipt envelope and export discipline specs live in [`C-Zenno/zoa-contracts`](https://github.com/C-Zenno/zoa-contracts) (RE-V0 / ED-V0).
+
 ## License
 
 Evaluation-only, observer-only. Outputs are evidence records, not decisions.
